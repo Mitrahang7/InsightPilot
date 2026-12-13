@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+*.log
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Data files
+datasets/*
+!datasets/.gitkeep
+
+# Operating system
+.DS_Store
+Thumbs.db
