@@ -6,7 +6,7 @@ InsightPilot is a local-first AI-powered data analysis system that aims to simpl
 
 Users will be able to upload structured datasets (CSV and Excel) and ask questions in natural language. The system will use a locally hosted Small Language Model (SLM), multi-agent orchestration, and analytical tools to generate queries, perform data analysis, verify results, and present insights through visualizations.
 
-## Planned Technologies
+## Technologies
 
 - **Frontend:** React
 - **Backend:** FastAPI
