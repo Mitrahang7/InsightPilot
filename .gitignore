@@ -21,3 +21,9 @@ datasets/*
 # Operating system
 .DS_Store
 Thumbs.db
+
+
+# Uploaded datasets and local database
+backend/storage/datasets/*
+!backend/storage/datasets/.gitkeep
+backend/storage/insightpilot.db
